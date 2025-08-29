@@ -1,0 +1,23 @@
+GameID,Platform,Genre,Title,Publisher,Purchase Date
+cod01,PlayStation,Action,COD,Activision,01/08/2020
+fifa02,Xbox,Sports,FIFA,EA Sports,01/08/2019
+cod02,PlayStation,Action,COD,Activision,01/09/2021
+mine01,Xbox,Adventure,MINECRAFT,Mojang,08/05/2023
+titan01,playstation,fps,TITANFALL,ea,19/08/2021
+cod03,xbox,action,cod,Activision,12/05/2021
+ghost01,playstation,action,ghost,blizzard,10/05/2022
+titan02,playstation,fps,TITANFALL,EA,10/11/2021
+titan03,playstation,fps,TITANFALL,EA,22/09/2022
+ghost02,xbox,action,ghost,blizzard,17/08/2022
+ghost03,playstation,action,ghost,blizzard,28/10/2023
+mine02,playstation,Action,COD,Activision,12/09/2022
+god01,playstation,adventure,godofwar,playstation,04/06/2020
+fifa01,xbox,sports,fifa,ea sports,10/09/2019
+spider01,playstation,action,spiderman,insomniac,05/03/2021
+spider02,xbox,action,spiderman,insomniac,10/04/2021
+fort01,playstation,action,fortnite,epicgames,01/08/2019
+fort02,xbox,action,fortnite,epicgames,01/08/2019
+gt01,playstation,racing,gtsport,ea,10/03/2019
+gt02,playstation,racing,gtsport,ea,13/04/2019
+horizon01,playstation,adventure,horizon,playstation,19/03/2020
+horizon02,playstation,adventure,horizon,playstation,08/05/2020

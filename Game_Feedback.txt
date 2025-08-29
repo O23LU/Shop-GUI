@@ -1,0 +1,9 @@
+GameID,Rating,Comments
+cod01,5,Excellent game!
+fifa02,4,Good but could be better.
+titan01,4,Average experience.
+mine01,2,Not very engaging.
+cod01,5,Highly enjoyable!
+mine01,4,great
+fifa02,3,great
+cod01,3,Average
